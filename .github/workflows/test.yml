@@ -9,6 +9,9 @@ on:
 
 jobs:
   test:
+    # Name the matrix flags in the check name, e.g. "test (3.14, libfuse,
+    # fuse3)" rather than GitHub's default "test (3.14, true, true)".
+    name: "test (${{ matrix.python-version }}${{ matrix.full && ', full' || '' }}${{ matrix.libfuse && ', libfuse' || '' }}${{ matrix.fuse3 && ', fuse3' || '' }})"
     strategy:
       fail-fast: false
       # Base matrix runs `tox` via tox-gh-actions (picks py3XX-nonetwork).
