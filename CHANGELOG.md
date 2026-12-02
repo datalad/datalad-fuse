@@ -1,3 +1,22 @@
+# 0.9.0 (Wed Dec 02 2026)
+
+#### 🚀 Enhancement
+
+- Name the matrix flags in the Test job names [#151](https://github.com/datalad/datalad-fuse/pull/151) ([@claude](https://github.com/claude) [@CodyCBakerPhD](https://github.com/CodyCBakerPhD))
+- Add `get_shared_adapter()` for convenience + boost remfile to ~1.1.17 for "size" arg [#149](https://github.com/datalad/datalad-fuse/pull/149) ([@claude](https://github.com/claude) [@CodyCBakerPhD](https://github.com/CodyCBakerPhD))
+
+#### 🐛 Bug Fix
+
+- Do not leave git pipes unclosed in a clone without git-annex initialized [#147](https://github.com/datalad/datalad-fuse/pull/147) ([@claude](https://github.com/claude) [@CodyCBakerPhD](https://github.com/CodyCBakerPhD))
+- Pass remfile its public `size=` argument; require remfile 0.1.17 [#150](https://github.com/datalad/datalad-fuse/pull/150) ([@claude](https://github.com/claude) [@CodyCBakerPhD](https://github.com/CodyCBakerPhD))
+
+#### Authors: 2
+
+- Claude ([@claude](https://github.com/claude))
+- Cody Baker ([@CodyCBakerPhD](https://github.com/CodyCBakerPhD))
+
+---
+
 # 0.8.2 (Mon Nov 09 2026)
 
 #### 🏠 Internal
